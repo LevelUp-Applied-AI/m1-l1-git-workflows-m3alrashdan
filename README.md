@@ -3,9 +3,9 @@
 
 ## Team Members
 
-- mousa (Data Engineer)
+- Mousa Alrashdan (Data Engineer)
 
--
+-Momen Hamza (AI Engineer)
 
 ---
 
